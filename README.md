@@ -77,4 +77,4 @@ Code style: C++20, `yh` namespace, PascalCase types, camelCase functions, 4-spac
 
 ## Licence
 
-Not picked yet. Until it is, the code is all rights reserved.
+MITNC-1.0. See [LICENSE](LICENSE).
